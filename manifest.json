@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Download Path",
+  "version": "1.1",
+  "description": "Click the icon to copy the most recent download's file path to clipboard",
+  "permissions": [
+    "downloads",
+    "clipboardWrite",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_title": "Copy last download path"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
